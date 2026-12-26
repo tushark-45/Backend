@@ -1,0 +1,16 @@
+{
+  "name": "04_yt-project",
+  "version": "1.0.0",
+  "description": "Project for learning",
+  "keywords": [
+    "JavaScript",
+    "Backend"
+  ],
+  "license": "ISC",
+  "author": "Tuhsar Kubde",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
